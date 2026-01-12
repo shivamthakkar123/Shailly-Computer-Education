@@ -1,0 +1,7 @@
+{
+  "name": "Shailly Computer Education (SCE) LMS",
+  "description": "A high-end, professional full-stack learning management system for SCE featuring course management, student dashboards, and certification generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
